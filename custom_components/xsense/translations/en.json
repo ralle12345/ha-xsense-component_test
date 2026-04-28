@@ -60,6 +60,14 @@
             "wifi_sw": {
                 "name": "Wifi Module Firmware"
             }
-        }
+        },                                    
+        "button": {                           
+            "test": {                         
+                "name": "Test alarm"          
+            },                                
+            "mute": {                         
+                "name": "Mute"                
+            }                                 
+        }       
     }
 }
